@@ -2586,10 +2586,11 @@ https://www.youtube.com/watch?v=19L5DbC2Ye4
 *** my-cljs-project.org
 (find-file-other-frame "/home/buyn/Dev/ClojureScript/tutorials/my-cljs-project/my-cljs-project.org")
 
+** brain
+[[file:~/Dropbox/orgs/org-Brain/ClojureScript Idioms.org]]
+[[file:~/Dropbox/orgs/org-Brain/ClojureScript Idioms.org::*link to turials][link to turials]]
+
 * TODO
-** DONE сделать первый запуск
-** DONE убрать КСС
-** DONE вычестить всё лишнее
 ** сделать копию темплата
 как отдельный проект для кичма и можно развивать его отдельно
 чтоб он включал всебя в томе чесле полу готовый орг
@@ -2597,19 +2598,6 @@ templ-korgwheel
 template keechma org figwheel
 
 * DONE arhiv
-** DONE сделать орг
-** DONE перенести в орг всё нужное
-** DONE сделать авто открытие орга
-видемо новый раздел десктоп
-и добавить по аналогии позиция файла
-** DONE сделать гит
-*** на сайте
-*** инит
-*** первый комит
-*** запостить
-** DONE взять за основу тудуер
-скопировать в папку версию тудуера
-без js
 
 * backlog
 * project comands
@@ -2763,7 +2751,7 @@ clojure -m cljs.main --compile my-cljs-project.core --repl
 ;; (load "~/INI/hydra-cfg.el")
 ;; (load "~/ELs/BuYn/reader.el")
  #+end_src
-* 2025-11-11
+* dd
 ** ttbg-cljs
 (find-file-other-frame "/home/buyn/Dev/ClojureScript/ttbg.cljs/ttbg-cljs-project.org")
 ** Necroteuch.org:
